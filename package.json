@@ -1,0 +1,23 @@
+{
+  "name": "sitemap-seo-auditor-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to parse public sitemap.xml feeds, extract URLs, lastmod, and priority for fast SEO audits.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "sitemap-audit": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/index.test.js"
+  },
+  "keywords": [
+    "sitemap-seo-auditor-cli",
+    "node-cli",
+    "abe-plugin"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
